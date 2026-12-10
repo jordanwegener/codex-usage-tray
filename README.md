@@ -2,6 +2,8 @@
 
 A lightweight, native Windows app that puts your remaining ChatGPT/Codex usage in the system tray.
 
+I built this because I kept wondering whether I could use more Codex this week or needed to slow down to avoid running out before the weekly reset. The tray shows how much quota and time you have left, so you can see whether you're on pace and adjust as you go.
+
 ## Features
 
 - Shows 5-hour and 7-day limits when they are available on your account.
@@ -26,9 +28,9 @@ The usage popup and tray settings, shown with sample data.
 
 <img src="docs/screenshots/usage.png" alt="Usage popup showing 5-hour and 7-day allowances and a countdown to the next reset" width="290"> <img src="docs/screenshots/settings.png" alt="Usage popup with tray appearance and countdown settings expanded" width="290">
 
-The tray can show remaining quota as a number or show reset time above a quota bar.
+From left to right, the tray previews show number circles, circles coloured by usage pace, and quota bars. Green means quota is lasting longer than time. Amber and red mean you're using it faster.
 
-![Number circle and quota bar tray icons for the 5-hour and 7-day windows](docs/screenshots/tray-icons.png)
+![Three pairs of 5-hour and 7-day tray icons showing plain number circles, green and red pace-coloured circles, and quota bars with reset countdowns](docs/screenshots/tray-icons.png)
 
 ## Build from source
 
