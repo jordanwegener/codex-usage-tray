@@ -24,11 +24,19 @@ Requires Windows 10 or 11, .NET Framework 4.8, and the Codex CLI (`codex`) on yo
 
 ## Screenshots
 
+### Colour by usage pace
+
+Choose **Number circle** and turn on **Color circle by usage pace** in the tray settings. Both examples below are halfway to the weekly reset. The green circle has 80% of its quota left and is ahead of pace. The red circle has 10% left and is behind pace. A smaller shortfall shows as amber.
+
+![Enlarged weekly tray icons showing a green 80 circle with a tooltip reading ahead 30pp, and a red 10 circle with a tooltip reading behind 40pp](docs/screenshots/pace-comparison.png)
+
+### Usage popup and tray settings
+
 The usage popup and tray settings, shown with sample data.
 
 <img src="docs/screenshots/usage.png" alt="Usage popup showing 5-hour and 7-day allowances and a countdown to the next reset" width="290"> <img src="docs/screenshots/settings.png" alt="Usage popup with tray appearance and countdown settings expanded" width="290">
 
-From left to right, the tray previews show number circles, circles coloured by usage pace, and quota bars. Green means quota is lasting longer than time. Amber and red mean you're using it faster.
+From left to right, the tray previews show number circles, circles coloured by usage pace, and quota bars at tray icon size.
 
 ![Three pairs of 5-hour and 7-day tray icons showing plain number circles, green and red pace-coloured circles, and quota bars with reset countdowns](docs/screenshots/tray-icons.png)
 
