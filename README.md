@@ -20,6 +20,16 @@ A lightweight, native Windows app that puts your remaining ChatGPT/Codex usage i
 
 Requires Windows 10 or 11, .NET Framework 4.8, and the Codex CLI (`codex`) on your `PATH`. Some account plans do not have a 5-hour limit; the app only shows limits returned for your account.
 
+## Screenshots
+
+The usage popup and tray settings, shown with sample data.
+
+<img src="docs/screenshots/usage.png" alt="Usage popup showing 5-hour and 7-day allowances and a countdown to the next reset" width="290"> <img src="docs/screenshots/settings.png" alt="Usage popup with tray appearance and countdown settings expanded" width="290">
+
+The tray can show remaining quota as a number or show reset time above a quota bar.
+
+![Number circle and quota bar tray icons for the 5-hour and 7-day windows](docs/screenshots/tray-icons.png)
+
 ## Build from source
 
 In PowerShell, run:
